@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary": "#ffffff",
+              "surface-container": "#ebefed",
+              "background": "#f7faf8",
+              "on-error-container": "#93000a",
+              "error": "#ba1a1a",
+              "outline": "#6e7976",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-highest": "#e0e3e1",
+              "on-secondary-fixed-variant": "#164f48",
+              "secondary-container": "#b3ebe0",
+              "surface-variant": "#e0e3e1",
+              "error-container": "#ffdad6",
+              "on-surface-variant": "#3e4946",
+              "primary-container": "#006b5e",
+              "surface-container-low": "#f1f4f2",
+              "tertiary": "#004f5a",
+              "tertiary-fixed-dim": "#55d7ed",
+              "on-tertiary-fixed": "#001f24",
+              "secondary-fixed-dim": "#9ad1c7",
+              "outline-variant": "#bec9c5",
+              "on-tertiary-fixed-variant": "#004e59",
+              "on-secondary": "#ffffff",
+              "tertiary-fixed": "#9eefff",
+              "inverse-primary": "#83d5c5",
+              "tertiary-container": "#006976",
+              "inverse-surface": "#2d3130",
+              "on-error": "#ffffff",
+              "on-primary-fixed-variant": "#005046",
+              "on-tertiary-container": "#74eaff",
+              "on-tertiary": "#ffffff",
+              "surface-container-high": "#e6e9e7",
+              "primary-fixed": "#9ff2e1",
+              "on-secondary-fixed": "#00201c",
+              "inverse-on-surface": "#eef1ef",
+              "on-surface": "#181c1b",
+              "surface-dim": "#d7dbd9",
+              "on-background": "#181c1b",
+              "secondary": "#32675f",
+              "surface": "#f7faf8",
+              "on-primary-fixed": "#00201b",
+              "surface-tint": "#006b5e",
+              "surface-bright": "#f7faf8",
+              "secondary-fixed": "#b6ede3",
+              "on-secondary-container": "#366c63",
+              "on-primary-container": "#95e8d8",
+              "primary-fixed-dim": "#83d5c5",
+              "primary": "#005147"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .bg-atelier-gradient {
+            background: linear-gradient(135deg, #005147 0%, #006b5e 100%);
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-background font-body text-on-background antialiased">
+<!-- SideNavBar -->
+<nav class="h-screen w-64 fixed left-0 top-0 border-r-0 bg-emerald-50 dark:bg-emerald-950 flex flex-col h-full py-8 px-4 z-50">
+<div class="mb-12 px-4">
+<h1 class="text-2xl font-bold text-emerald-900 dark:text-emerald-50 font-headline tracking-tight">Vitality</h1>
+<p class="text-xs uppercase tracking-widest text-emerald-700/60 font-medium">Clinical Atelier</p>
+</div>
+<div class="flex flex-col gap-2 flex-grow">
+<a class="flex items-center gap-4 px-4 py-3 rounded-xl transition-all text-emerald-700/70 dark:text-emerald-300/60 hover:bg-emerald-100 dark:hover:bg-emerald-800" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-manrope tracking-tight font-semibold">Dashboard</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 rounded-xl transition-all text-emerald-700/70 dark:text-emerald-300/60 hover:bg-emerald-100 dark:hover:bg-emerald-800" href="#">
+<span class="material-symbols-outlined" data-icon="restaurant">restaurant</span>
+<span class="font-manrope tracking-tight font-semibold">Recipe Finder</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 rounded-xl transition-all text-emerald-900 dark:text-emerald-50 font-bold border-r-4 border-emerald-900 dark:border-emerald-50 bg-emerald-100/50 dark:bg-emerald-800/30" href="#">
+<span class="material-symbols-outlined" data-icon="calculate" style="font-variation-settings: 'FILL' 1;">calculate</span>
+<span class="font-manrope tracking-tight font-semibold">BMI Calculator</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 rounded-xl transition-all text-emerald-700/70 dark:text-emerald-300/60 hover:bg-emerald-100 dark:hover:bg-emerald-800" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-manrope tracking-tight font-semibold">Profile</span>
+</a>
+</div>
+<div class="mt-auto px-4 pt-8 border-t border-emerald-100 dark:border-emerald-900/40">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed font-bold">JD</div>
+<div>
+<p class="text-sm font-bold text-emerald-900">Julianne Deau</p>
+<p class="text-[10px] uppercase tracking-tighter text-emerald-700/60">Premium Member</p>
+</div>
+</div>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="ml-64 min-h-screen relative">
+<!-- TopNavBar -->
+<header class="fixed top-0 right-0 left-64 h-16 z-40 bg-white/85 dark:bg-emerald-950/85 backdrop-blur-md border-b border-emerald-100/20 dark:border-emerald-800/20 flex items-center justify-between px-8 w-full">
+<div class="flex items-center">
+<span class="text-xl font-black text-emerald-900 dark:text-emerald-50 font-headline uppercase tracking-tighter">The Vitality Editorial</span>
+</div>
+<div class="flex items-center gap-6">
+<div class="relative hidden lg:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline-variant scale-75">search</span>
+<input class="bg-surface-container-high border-none rounded-full pl-10 pr-4 py-1.5 text-sm w-64 focus:ring-1 focus:ring-primary/20 transition-all" placeholder="Search insights..." type="text"/>
+</div>
+<div class="flex items-center gap-4 text-emerald-900">
+<button class="material-symbols-outlined hover:text-emerald-600 transition-all" data-icon="notifications">notifications</button>
+<button class="material-symbols-outlined hover:text-emerald-600 transition-all" data-icon="settings">settings</button>
+<div class="w-8 h-8 rounded-full bg-emerald-100 overflow-hidden">
+<img alt="User avatar" class="w-full h-full object-cover" data-alt="professional portrait of a woman in a clean, minimalist studio setting with soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2saw7zYCjRrQs1_vx_S6xScInIqUBVEr1Qc7x5EejjTInkMS1RiMkuvKSl97p5nYR_6giizfWkM4jjDxlDhHXHQruX44Pg6ft8odcsrFLhGPuIpUcLOt7tFkbVCJ8Wp_7B21SRQcdHLrHcnW6rE4sJObM8Y5iqEYqcXCG3Wdp-LvhUu0CMJTNF9cTgG5yu6TdocR21T7PnHXxOc_HXmhocoMO4Is1hDvdHPa3TKyOrfOKhEQ-FLbb7VWEvuVCuZdhJ9WYfcuQXjs"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Canvas -->
+<div class="pt-24 pb-12 px-12 max-w-7xl mx-auto">
+<!-- Header Section -->
+<div class="mb-12">
+<h2 class="text-5xl font-black font-headline text-primary tracking-tighter mb-2">BMI Analysis</h2>
+<p class="text-on-surface-variant max-w-xl text-lg font-light leading-relaxed">Advanced biometric tracking for clinical-grade health management. Precision data informs your nutritional strategy.</p>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-12 gap-8 items-start">
+<!-- Input Module (4 columns) -->
+<div class="col-span-12 lg:col-span-4 flex flex-col gap-8">
+<section class="bg-surface-container-low p-8 rounded-xl">
+<h3 class="font-headline font-bold text-on-surface mb-8 tracking-tight">Biometric Inputs</h3>
+<div class="space-y-10">
+<div class="group">
+<label class="block text-[10px] uppercase tracking-widest text-on-surface-variant font-bold mb-4">Height (cm)</label>
+<div class="relative border-b-2 border-outline-variant/30 group-focus-within:border-primary transition-colors pb-2">
+<input class="w-full bg-transparent border-none p-0 text-3xl font-headline font-semibold text-primary focus:ring-0" type="number" value="175"/>
+<span class="absolute right-0 bottom-3 text-sm font-medium text-outline">cm</span>
+</div>
+</div>
+<div class="group">
+<label class="block text-[10px] uppercase tracking-widest text-on-surface-variant font-bold mb-4">Weight (kg)</label>
+<div class="relative border-b-2 border-outline-variant/30 group-focus-within:border-primary transition-colors pb-2">
+<input class="w-full bg-transparent border-none p-0 text-3xl font-headline font-semibold text-primary focus:ring-0" type="number" value="72"/>
+<span class="absolute right-0 bottom-3 text-sm font-medium text-outline">kg</span>
+</div>
+</div>
+<button class="w-full py-4 bg-atelier-gradient text-on-primary font-bold rounded-xl tracking-tight flex items-center justify-center gap-2 shadow-lg shadow-primary/10 hover:scale-[1.02] active:scale-95 transition-all">
+<span class="material-symbols-outlined scale-90" data-icon="refresh">refresh</span>
+                                Re-Calculate Biometrics
+                            </button>
+</div>
+</section>
+<!-- Status Indicator Mini-card -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border-l-4 border-secondary shadow-sm">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-secondary">Optimal Status</h4>
+<p class="text-xs text-on-surface-variant">Your current BMI falls within the medically recommended range for your demographic.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- BMI Result Display (8 columns) -->
+<div class="col-span-12 lg:col-span-8 flex flex-col gap-8">
+<!-- Hero Result Card -->
+<section class="bg-surface-container-lowest p-10 rounded-xl relative overflow-hidden flex flex-col md:flex-row gap-12 items-center">
+<div class="relative z-10 text-center md:text-left">
+<p class="text-[10px] uppercase tracking-[0.2em] font-bold text-on-surface-variant mb-2">Calculated Index</p>
+<h2 class="text-[8rem] font-black font-headline text-primary leading-none tracking-tighter">23.5</h2>
+<div class="mt-4 flex items-center gap-2 justify-center md:justify-start">
+<span class="px-3 py-1 bg-secondary text-on-secondary text-xs font-bold rounded-full uppercase tracking-widest">Healthy Weight</span>
+<span class="material-symbols-outlined text-secondary" data-icon="trending_down">trending_down</span>
+<span class="text-xs font-medium text-on-surface-variant">-0.4 since last month</span>
+</div>
+</div>
+<!-- Radial Progress Visual -->
+<div class="relative flex-grow flex justify-center items-center">
+<svg class="w-64 h-64 -rotate-90">
+<circle class="text-outline-variant/20" cx="128" cy="128" fill="transparent" r="110" stroke="currentColor" stroke-width="2"></circle>
+<circle class="text-primary" cx="128" cy="128" fill="transparent" r="110" stroke="currentColor" stroke-dasharray="691" stroke-dashoffset="180" stroke-linecap="round" stroke-width="8"></circle>
+</svg>
+<div class="absolute text-center">
+<span class="block text-xs uppercase tracking-widest font-bold text-outline">Percentile</span>
+<span class="text-3xl font-black font-headline text-tertiary">74th</span>
+</div>
+</div>
+<!-- Background Pattern Decor -->
+<div class="absolute top-0 right-0 w-32 h-32 opacity-5">
+<span class="material-symbols-outlined text-[10rem]" data-icon="medical_services">medical_services</span>
+</div>
+</section>
+<!-- Feedback & Comparison -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<section class="bg-surface-container-low p-6 rounded-xl">
+<h4 class="text-[10px] uppercase tracking-widest font-bold text-on-surface-variant mb-6 flex items-center justify-between">
+                                Comparative Range
+                                <span class="material-symbols-outlined text-sm" data-icon="info">info</span>
+</h4>
+<div class="space-y-4">
+<div class="flex justify-between items-center text-sm">
+<span class="text-outline">Underweight</span>
+<span class="font-bold">&lt; 18.5</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-full"></div>
+</div>
+<div class="flex justify-between items-center text-sm">
+<span class="text-primary font-bold">Normal</span>
+<span class="font-bold">18.5 – 24.9</span>
+</div>
+<div class="flex justify-between items-center text-sm">
+<span class="text-outline">Overweight</span>
+<span class="font-bold">25.0 – 29.9</span>
+</div>
+</div>
+</section>
+<section class="bg-tertiary text-on-tertiary p-6 rounded-xl flex flex-col justify-between">
+<div class="space-y-2">
+<h4 class="font-headline font-bold text-lg">Daily Recommendation</h4>
+<p class="text-sm text-on-tertiary-container/80 leading-relaxed italic">"Your current index suggests a metabolic equilibrium. Prioritize lean proteins and complex carbohydrates to maintain lean muscle mass."</p>
+</div>
+<a class="mt-4 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest hover:underline" href="#">
+                                View Full Clinical Report
+                                <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</section>
+</div>
+<!-- Maps Placeholder Section -->
+<section class="mt-4">
+<div class="flex items-center justify-between mb-6">
+<div>
+<h3 class="font-headline font-bold text-2xl text-on-surface tracking-tight">Nearby Healthy Resources</h3>
+<p class="text-xs text-on-surface-variant">Top-rated organic kitchens and nutritionist-approved dining within 2km.</p>
+</div>
+<button class="px-4 py-2 bg-surface-container-high rounded-full text-xs font-bold uppercase tracking-widest hover:bg-surface-container-highest transition-colors">Expand Map</button>
+</div>
+<div class="w-full h-80 rounded-xl overflow-hidden relative group bg-surface-container shadow-inner">
+<img alt="Map area" class="w-full h-full object-cover grayscale brightness-75 contrast-125" data-alt="minimalist aesthetic map view of an urban city center with green space markers and clean white street styling" data-location="San Francisco" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGnHwC6Z8w5yXZtVYzSfXsRUig_qdqAoHxN3Idts_ZQfs8I1W-qLe5FIk7o5NhbFXnTEWHTYti7TXCfSqjzgWl8SFrmPDZGNoR6bP0i7_Ec2AzBI6hbW4Va0hePHXm_f58ul1gDT491I4kLXSM5ThXo28nr-egVKdDpuofEnefTMHuudlmZVJR-0VNYloF_ogRHhRUXa6BWnYLZGE1P7oYbIv7skYbnhgJ0Fa1i8Cctz5rSaNQz2gmgfe71ZzbaTGJernDAJdlbPw"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="glass-panel p-6 rounded-xl shadow-2xl flex flex-col items-center gap-4 text-center border border-white/20">
+<div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center text-white animate-pulse">
+<span class="material-symbols-outlined" data-icon="location_on" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+<div>
+<p class="font-headline font-bold text-on-surface">Precision Map Enabled</p>
+<p class="text-xs text-on-surface-variant px-4">Integrating your biometric data with local venue nutritional transparency ratings.</p>
+</div>
+</div>
+</div>
+<!-- Map Markers Floating -->
+<div class="absolute top-10 left-1/4 glass-panel px-3 py-1.5 rounded-full flex items-center gap-2 shadow-sm">
+<div class="w-2 h-2 rounded-full bg-emerald-500"></div>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Green Leaf Grill</span>
+</div>
+<div class="absolute bottom-20 right-1/3 glass-panel px-3 py-1.5 rounded-full flex items-center gap-2 shadow-sm">
+<div class="w-2 h-2 rounded-full bg-emerald-500"></div>
+<span class="text-[10px] font-bold uppercase tracking-tighter">The Vitality Bowl</span>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<footer class="w-full py-12 px-8 border-t border-emerald-100 dark:border-emerald-900 bg-emerald-50 dark:bg-emerald-950 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-inter text-xs uppercase tracking-widest text-emerald-600 dark:text-emerald-400">© 2024 The Vitality Editorial. Precision Nutrition.</p>
+<div class="flex gap-8">
+<a class="font-inter text-xs uppercase tracking-widest text-emerald-600 dark:text-emerald-400 hover:underline decoration-emerald-500 opacity-80 hover:opacity-100 transition-all" href="#">Privacy Policy</a>
+<a class="font-inter text-xs uppercase tracking-widest text-emerald-600 dark:text-emerald-400 hover:underline decoration-emerald-500 opacity-80 hover:opacity-100 transition-all" href="#">Support Center</a>
+<a class="font-inter text-xs uppercase tracking-widest text-emerald-600 dark:text-emerald-400 hover:underline decoration-emerald-500 opacity-80 hover:opacity-100 transition-all" href="#">Terms of Service</a>
+</div>
+</footer>
+</main>
+<!-- Contextual FAB (Hidden as per rules for Details/Calculators screens, but included if needed for Home) -->
+<!-- Suppressed for this view -->
+</body></html>
